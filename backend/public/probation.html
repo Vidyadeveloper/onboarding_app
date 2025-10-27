@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Step 6: Training Information</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="container">
+    <h2>Step 7: Probation Information</h2>
+    <form id="probationForm">
+      <div class="form-group">
+        <label>Probation Period (months)</label>
+        <input
+          type="number"
+          id="probation_period"
+          class="form-control"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label>Probation Review Date</label>
+        <input type="date" id="probation_review" class="form-control" />
+      </div>
+      <button type="submit" class="btn btn-primary">Next</button>
+    </form>
+    <script src="js/config.js"></script>
+    <script src="js/probation.js"></script>
+  </body>
+</html>

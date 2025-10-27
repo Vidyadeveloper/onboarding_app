@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Compensation Information</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"
+    />
+  </head>
+  <body class="container">
+    <h2>Step 3: Compensation Information</h2>
+    <form id="compensationForm">
+      <div class="form-group">
+        <label>Salary</label>
+        <input type="number" id="salary" class="form-control" required />
+      </div>
+      <div class="form-group">
+        <label>Bonus</label>
+        <input type="number" id="bonus" class="form-control" />
+      </div>
+      <div class="form-group">
+        <label>Pay Frequency</label>
+        <select id="pay_frequency" class="form-control" required>
+          <option value="">Select</option>
+          <option>Monthly</option>
+          <option>Quarterly</option>
+          <option>Yearly</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Next</button>
+    </form>
+
+    <script src="js/config.js"></script>
+    <script src="js/compensation.js"></script>
+  </body>
+</html>
